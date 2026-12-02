@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+librosa>=0.11,<0.12
+matplotlib>=3.9,<4
+numpy>=1.26,<3
+soundfile>=0.13,<0.14
+pretty-midi>=0.2.10,<0.3
